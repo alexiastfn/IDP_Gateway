@@ -143,7 +143,7 @@ services:
 
       - name: channel-add-member
         paths:
-          - /<int:channel_id>/add_member
+          -  /add_member
         methods:
           - POST
         strip_path: false
@@ -159,7 +159,7 @@ services:
 
       - name: channel-send-invitation
         paths:
-          - /<int:channel_id>/invite
+          - /invite
         methods:
           - POST
         strip_path: false
@@ -191,7 +191,7 @@ services:
 
       - name: channel-accept-invitation
         paths:
-          - /accept_invitation/<int:invitation_id>
+          - /accept_invitation
         methods:
           - POST
         strip_path: false
@@ -207,7 +207,7 @@ services:
 
       - name: channel-get-info
         paths:
-          - /info/<string:channel_name>
+          - /info
         methods:
           - GET
         strip_path: false
